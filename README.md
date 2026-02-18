@@ -105,7 +105,7 @@ Header → `Authorization: Bearer <your_token>`
 
 ## 📹 YouTube Tutorial
 🎥 Watch the full Shorts video here:  
-👉 [**Build Login + Token Auth with FastAPI**](https://www.youtube.com/@programmerchandra)
+👉 [**Build Login + Token Auth with FastAPI**](https://youtube.com/shorts/AYjDB32SqT0?si=nHK6egQVa9NPKAAO)
 
 ---
 
